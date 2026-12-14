@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_container"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFDF8"
+    android:orientation="vertical"
+    android:paddingLeft="14dp"
+    android:paddingRight="14dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <!-- Hàng trên: Ảnh Avatar Anime + Tiến độ + % -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/widget_avatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/kokona"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="6dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tiến độ hôm nay"
+                android:textColor="#1E293B"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_slogan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Kiểm tra tiến trình, cố lên nhé! ✨"
+                android:textColor="#D97706"
+                android:textSize="10sp"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/widget_percent_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="#E65100"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/widget_progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="6dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#F59E0B"
+        android:progressBackgroundTint="#E2E8F0" />
+
+    <!-- Dãy 7 ngày trong tuần -->
+    <LinearLayout
+        android:id="@+id/widget_week_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="7">
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_mon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T2" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_mon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_tue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T3" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_tue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_wed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T4" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_wed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_thu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T5" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_thu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_fri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T6" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_fri" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_sat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="T7" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_sat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+            <TextView android:id="@+id/day_text_sun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CN" android:textSize="9sp" android:textColor="#94A3B8"/>
+            <TextView android:id="@+id/day_sun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="•" android:textColor="#CBD5E1" android:textSize="13sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
